@@ -28,3 +28,9 @@ Please note you should `cd` to another appropriate place where your user has wri
 cmake .
 make
 ```
+
+## Configure WHIP
+1. Copy `whip.cfg.sample` to `whip.cfg`
+1. Edit `whip.cfg`
+    1. Change the `password` entry to have a value that you'll later add to the appropriate Halcyon configuration files.
+    1. Change the `disk_storage_root` entry to point to where you wan the asset files to be stored.  Be sure to create this folder as WHIP will not create it for you.  Please note that on Linux the path can be relative from the CWD or absolute from root.
